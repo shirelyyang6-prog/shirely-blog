@@ -16,3 +16,13 @@ WhatsApp: [+1 603-522-2587](https://wa.me/16035222587?text=Hi%20Shirely%2C%20I%2
 Tell me what you need, your deadline, and your budget range. I reply within one business day (China time, UTC+8).
 
 接单联系（海外客户）：请说明需求、截止时间和预算范围，一个工作日内回复（中国时间）。
+
+## Services at a glance
+
+| Service | Length | Subtitles |
+|---|---|---|
+| Brand promotional video | 30–90 seconds | Chinese / English / bilingual |
+| Product / UGC video | 15–38 seconds | Bilingual available |
+| Short-form social video | 30–38 seconds | Bilingual Chinese-English |
+
+Full details: [AI video services](/shirely-blog/posts/ai-video-services/)
