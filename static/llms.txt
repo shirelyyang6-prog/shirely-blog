@@ -6,6 +6,9 @@
 - [Work with me](https://shirelyyang6-prog.github.io/shirely-blog/posts/work-with-me/): services, process, and contact
 - [AI video services](https://shirelyyang6-prog.github.io/shirely-blog/posts/ai-video-services/): service comparison table and specifications
 
+## Shop
+- [Afdian shop](https://afdian.com/qiflow): QiFlow 五感安睡手册 (¥19.9) and monthly membership (¥29/month), Chinese platform
+
 ## About
 - Solo AI video maker; full pipeline: concept, generation, voiceover, subtitles, music, cover image
 - Deliverables: vertical/horizontal video files ready for TikTok, YouTube Shorts, Instagram Reels, Xiaohongshu, Douyin, Bilibili

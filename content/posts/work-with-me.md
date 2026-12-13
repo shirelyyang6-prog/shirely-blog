@@ -26,3 +26,9 @@ Tell me what you need, your deadline, and your budget range. I reply within one 
 | Short-form social video | 30–38 seconds | Bilingual Chinese-English |
 
 Full details: [AI video services](/shirely-blog/posts/ai-video-services/)
+
+## Shop / 爱发电小店
+
+《五感安睡手册（21天跟练）》¥19.9、月度会员 ¥29/月，在爱发电购买：[afdian.com/qiflow](https://afdian.com/qiflow)
+
+QiFlow shop on Afdian (Chinese platform): [https://afdian.com/qiflow](https://afdian.com/qiflow)

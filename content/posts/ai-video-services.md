@@ -30,3 +30,5 @@ Shirely Yang is a solo AI video maker who produces brand and product videos made
 ## How to order
 
 Send your brief, deadline, and budget range on WhatsApp: [+1 603-522-2587](https://wa.me/16035222587?text=Hi%20Shirely%2C%20I%27d%20like%20a%20video%20sample.)
+
+QiFlow shop (Afdian, Chinese platform): [https://afdian.com/qiflow](https://afdian.com/qiflow)
